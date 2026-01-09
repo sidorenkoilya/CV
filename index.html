@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ілля Сидоренко — CV | Frontend • Full-Stack • Manual QA</title>
+  <meta name="description" content="Strong Junior Frontend / Full-Stack / Manual QA. Темне, красиве, анімоване CV. ПК wow + мобільне читабельне." />
+
+  <!-- ✅ Всі файли/картинки у корені: photo.png, instagram.png, telegram.png, tiktok.png, fb.png, linkedin.png, call.png, mail.png -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="print.css" media="print" />
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="bgContinuous">
+  <!-- TOPBAR -->
+  <header class="topbar" id="top">
+    <div class="topbar__inner">
+      <a class="brand" href="#top" aria-label="На початок">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Ilya Sidorenko</span>
+      </a>
+
+      <!-- DESKTOP NAV (burger на ПК не існує, тільки звичайне меню) -->
+      <nav class="nav desktopOnly" aria-label="Навігація">
+        <a class="nav__link" href="#about" data-i18n="nav_about">Про мене</a>
+        <a class="nav__link" href="#skills" data-i18n="nav_skills">Навички</a>
+        <a class="nav__link" href="#experience" data-i18n="nav_exp">Досвід</a>
+        <a class="nav__link" href="#education" data-i18n="nav_edu">Освіта</a>
+        <a class="nav__link" href="#qa" data-i18n="nav_qa">QA</a>
+        <a class="nav__link" href="#contacts" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <!-- Language switch (працює без доп. файлів) -->
+        <div class="lang" role="group" aria-label="Language">
+          <button class="lang__btn is-active" id="langUA" type="button">UA</button>
+          <button class="lang__btn" id="langEN" type="button">EN</button>
+        </div>
+
+        <!-- Print: тільки ПК -->
+        <button class="btn btn--ghost desktopOnly" id="btnPrint" type="button" aria-label="Роздрукувати">
+          🖨 <span data-i18n="print_btn">Роздрукувати</span>
+        </button>
+      </div>
+
+      <!-- MOBILE burger (на ПК НЕ видно через mobileOnly) -->
+      <button class="burger mobileOnly" id="burger" type="button" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+   
+  </header>
+
+  <main class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <section class="card card--profile">
+        <div class="profile">
+          <div class="profile__photoWrap">
+            <img class="profile__photo" src="photo.png" alt="Фото: Ілля Сидоренко" />
+            <span class="profile__ring" aria-hidden="true"></span>
+          </div>
+
+          <div class="profile__meta">
+            <h1 class="profile__name" data-i18n="name">Ілля Сидоренко</h1>
+            <p class="profile__role" data-i18n="headline_role">Frontend • Full-Stack • Manual QA (Strong Junior)</p>
+
+            <div class="chips" aria-label="Core stack">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Flutter</span>
+              <span class="chip">Manual QA</span>
+            </div>
+
+            <!-- Contact buttons -->
+            <div class="ctaRow">
+              <a class="btn btn--primary" href="tel:+380638122604" aria-label="Call">
+                <img class="icon" src="call.png" alt="" aria-hidden="true" />
+                <span data-i18n="call">Подзвонити</span>
+              </a>
+
+              <a class="btn btn--secondary" href="mailto:ilyasidorenko1992@gmail.com" aria-label="Email">
+                <img class="icon" src="mail.png" alt="" aria-hidden="true" />
+                <span data-i18n="email">Пошта</span>
+              </a>
+
+              <button class="btn btn--ghost" id="btnCopyContacts" type="button"
+                data-copy="+380638122604 | ilyasidorenko1992@gmail.com">
+                📋 <span data-i18n="copy_contacts">Скопіювати</span>
+              </button>
+            </div>
+
+            <!-- Social -->
+            <div class="social" aria-label="Social links">
+              <a class="social__btn" target="_blank" rel="noreferrer"
+                 href="https://www.instagram.com/ilya._sidorenko?igsh=NjUxNnc3bnNudGw1&utm_source=qr"
+                 aria-label="Instagram">
+                <img class="icon" src="instagram.png" alt="" aria-hidden="true" />
+              </a>
+              <a class="social__btn" target="_blank" rel="noreferrer"
+                 href="https://t.me/Ilya_sidorenk0" aria-label="Telegram">
+                <img class="icon" src="telegram.png" alt="" aria-hidden="true" />
+              </a>
+              <a class="social__btn" target="_blank" rel="noreferrer"
+                 href="https://www.tiktok.com/@sidorenko0o" aria-label="TikTok">
+                <img class="icon" src="tiktok.png" alt="" aria-hidden="true" />
+              </a>
+              <a class="social__btn" target="_blank" rel="noreferrer"
+                 href="https://www.facebook.com/share/1DHQEzDBMo/?mibextid=wwXIfr"
+                 aria-label="Facebook">
+                <img class="icon" src="fb.png" alt="" aria-hidden="true" />
+              </a>
+              <a class="social__btn" target="_blank" rel="noreferrer"
+                 href="https://www.linkedin.com/in/ilya-sidorenko-a3860b246"
+                 aria-label="LinkedIn">
+                <img class="icon" src="linkedin.png" alt="" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div class="mini">
+              <div class="mini__row">
+                <span class="mini__k" data-i18n="city_k">Місто</span>
+                <span class="mini__v" data-i18n="city_v">Київ</span>
+              </div>
+              <div class="mini__row">
+                <span class="mini__k" data-i18n="level_k">Рівень</span>
+                <span class="mini__v" data-i18n="level_v">Strong Junior</span>
+              </div>
+              <div class="mini__row">
+                <span class="mini__k" data-i18n="roles_k">Ролі</span>
+                <span class="mini__v" data-i18n="roles_v">Frontend / Full-Stack / QA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actions -->
+      <section class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="actions_title">Швидкі кнопки</h3>
+        </div>
+        <div class="card__body">
+          <div class="actionGrid">
+            <button class="action action--glow" id="openApps" type="button">
+              <span class="action__title" data-i18n="nda_btn">Продукти (NDA)</span>
+              <span class="action__desc" data-i18n="nda_desc">5 застосунків • продано в різні країни</span>
+              <span class="action__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <button class="action" id="openCases" type="button">
+              <span class="action__title" data-i18n="qa_cases_btn">QA test cases</span>
+              <span class="action__desc" data-i18n="qa_cases_desc">50 кейсів з розгортанням</span>
+              <span class="action__arrow" aria-hidden="true">→</span>
+            </button>
+
+            <a class="action" href="#skills">
+              <span class="action__title" data-i18n="skills_jump">Навички</span>
+              <span class="action__desc" data-i18n="skills_jump_desc">кнопки / теги / рівні</span>
+              <span class="action__arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a class="action" href="#experience">
+              <span class="action__title" data-i18n="exp_jump">Досвід</span>
+              <span class="action__desc" data-i18n="exp_jump_desc">де / коли / що робив</span>
+              <span class="action__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- CONTENT -->
+    <section class="content">
+      <!-- HERO -->
+      <section class="card hero">
+        <div class="hero__inner">
+          <div class="hero__badge">
+            <span class="pulse" aria-hidden="true"></span>
+            <span data-i18n="open_to_work">Відкритий до дистанційної роботи / проєктів</span>
+          </div>
+
+          <h2 class="hero__title" data-i18n="hero_title">
+            Frontend • Full-Stack • Manual QA — роблю інтерфейси, інтеграції та знаходжу баги.
+          </h2>
+
+          <p class="hero__lead" data-i18n="hero_lead">
+            Strong Junior. Швидко навчаюсь, люблю порядок у коді та якість у продукті. Працюю на результат.
+          </p>
+
+          <div class="tabs" role="tablist" aria-label="Roles">
+            <button class="tab is-active" type="button" data-role="frontend" data-i18n="tab_frontend">Frontend</button>
+            <button class="tab" type="button" data-role="fullstack" data-i18n="tab_fullstack">Full-Stack</button>
+            <button class="tab" type="button" data-role="qa" data-i18n="tab_qa">Manual QA</button>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <div class="stat__n">HTML/CSS/JS</div>
+              <div class="stat__l" data-i18n="stat1">адаптив • анімації • компоненти</div>
+            </div>
+            <div class="stat">
+              <div class="stat__n">React • Node.js</div>
+              <div class="stat__l" data-i18n="stat2">API • інтеграції • деплой</div>
+            </div>
+            <div class="stat">
+              <div class="stat__n">QA</div>
+              <div class="stat__l" data-i18n="stat3">кейси • чеклісти • баг-репорти</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="about_title">Про мене</h3>
+          <span class="badge badge--glow">Strong Junior</span>
+        </div>
+        <div class="card__body">
+          <p data-i18n="about_p1">
+            Я — Strong Junior Frontend / Full-Stack та Manual QA. До IT мав великий досвід у виробництві та сервісі:
+            машиніст різних типів кранів, бармен/адміністратор, директор у пекарні/кондитерській, рієлтор, багато часу за кермом.
+            У 2022 навчався в GoIT, робив проєкти для себе та клієнтів. QA почав активно прокачувати у 2025 (практика/волонтерство для досвіду).
+          </p>
+
+          <div class="kpi">
+            <div class="kpi__item">
+              <div class="kpi__k" data-i18n="about_focus_k">Фокус</div>
+              <div class="kpi__v" data-i18n="about_focus_v">UX • швидкість • структура • відповідальність</div>
+            </div>
+            <div class="kpi__item">
+              <div class="kpi__k" data-i18n="about_strength_k">Сильні сторони</div>
+              <div class="kpi__v" data-i18n="about_strength_v">дисципліна • системність • швидке навчання</div>
+            </div>
+            <div class="kpi__item">
+              <div class="kpi__k" data-i18n="about_ready_k">Готовність</div>
+              <div class="kpi__v" data-i18n="about_ready_v">віддалено • можу без досвіду, якщо є навчання</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="skills_title">Навички (Tech)</h3>
+          <span class="badge badge--soft" data-i18n="skills_badge">максимум у кнопках</span>
+        </div>
+
+        <div class="card__body">
+          <div class="skillGrid">
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Frontend</span>
+                <span class="skill__level" data-i18n="lvl_strong">strong</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Flex/Grid</span>
+                <span class="tag">Responsive</span>
+                <span class="tag">Animations</span>
+                <span class="tag">BEM</span>
+                <span class="tag">Accessibility</span>
+                <span class="tag">SEO basics</span>
+                <span class="tag">Performance</span>
+              </div>
+              <div class="bar" data-bar="86"><span></span></div>
+            </article>
+
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name">React</span>
+                <span class="skill__level" data-i18n="lvl_good">good</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">Hooks</span>
+                <span class="tag">Components</span>
+                <span class="tag">State</span>
+                <span class="tag">Routing</span>
+                <span class="tag">Forms</span>
+                <span class="tag">Fetch/Axios</span>
+                <span class="tag">UI libs</span>
+              </div>
+              <div class="bar" data-bar="74"><span></span></div>
+            </article>
+
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Node.js / Full-Stack</span>
+                <span class="skill__level" data-i18n="lvl_good">good</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">REST</span>
+                <span class="tag">Auth</span>
+                <span class="tag">JWT</span>
+                <span class="tag">CRUD</span>
+                <span class="tag">Deploy</span>
+                <span class="tag">Env</span>
+              </div>
+              <div class="bar" data-bar="70"><span></span></div>
+            </article>
+
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Flutter</span>
+                <span class="skill__level" data-i18n="lvl_good">good</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">Dart</span>
+                <span class="tag">Widgets</span>
+                <span class="tag">Navigation</span>
+                <span class="tag">State basics</span>
+                <span class="tag">API</span>
+                <span class="tag">Build</span>
+              </div>
+              <div class="bar" data-bar="66"><span></span></div>
+            </article>
+
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name">Manual QA</span>
+                <span class="skill__level" data-i18n="lvl_growing">growing</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">Test Cases</span>
+                <span class="tag">Checklists</span>
+                <span class="tag">Bug Reports</span>
+                <span class="tag">Regression</span>
+                <span class="tag">Smoke</span>
+                <span class="tag">DevTools</span>
+                <span class="tag">Postman (basic)</span>
+                <span class="tag">HTTP/JSON</span>
+                <span class="tag">UI/UX</span>
+              </div>
+              <div class="bar" data-bar="62"><span></span></div>
+            </article>
+
+            <article class="skill">
+              <div class="skill__top">
+                <span class="skill__name" data-i18n="skills_tools_title">Інструменти</span>
+                <span class="skill__level">everyday</span>
+              </div>
+              <div class="skill__tags">
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">VS Code</span>
+                <span class="tag">Chrome DevTools</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Notion</span>
+                <span class="tag">Trello/Jira (basic)</span>
+                <span class="tag">Linux basic</span>
+              </div>
+              <div class="bar" data-bar="78"><span></span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="exp_title">Досвід</h3>
+          <span class="badge badge--soft" data-i18n="exp_badge">кар’єра по роках</span>
+        </div>
+
+        <div class="card__body">
+          <div class="timeline">
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_dbk_title">ДБК-4 — машиніст мостового крана</h4>
+                  <span class="tl__time">2013 — 2015</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_dbk_1">Керування мостовим краном, виробничі задачі, робота за регламентами</li>
+                  <li data-i18n="exp_dbk_2">Безпека, точність, відповідальність</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_tar_title">Tarantino Family — бармен → адміністратор</h4>
+                  <span class="tl__time">2015 — 2018</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_tar_1">Виріс від бармена до адміністратора: зміни, стандарти, контроль сервісу</li>
+                  <li data-i18n="exp_tar_2">Заклади: Murakami, Rucola, Хачапури і Вино, Lucky Luciano, Il Molino</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_metro_title">Київметробуд — машиніст крана</h4>
+                  <span class="tl__time">2018 — 2020</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_metro_1">Робота зі спецтехнікою на об’єктах (відповідальні підйоми/переміщення)</li>
+                  <li data-i18n="exp_metro_2">Дисципліна, координація з бригадою, техніка безпеки</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_mix_title">Рієлтор + директор (кондитерська/пекарня)</h4>
+                  <span class="tl__time">2020 — 2022</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_mix_1">Рієлтор: покази, клієнти, супровід угод</li>
+                  <li data-i18n="exp_mix_2">Директор: команда, закупівлі, якість, процеси, звітність</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_goit_title">GoIT → IT проєкти (Frontend)</h4>
+                  <span class="tl__time">2022 — <span data-i18n="present">зараз</span></span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_goit_1">Навчання GoIT + власні проєкти та фриланс</li>
+                  <li data-i18n="exp_goit_2">Сайти/лендінги, інтеграції, UI, анімації, деплой</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="exp_qa_title">Manual QA (практика/досвід)</h4>
+                  <span class="tl__time">2025 — <span data-i18n="present">зараз</span></span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="exp_qa_1">Вивчив QA у 2025, надавав послуги безкоштовно для досвіду</li>
+                  <li data-i18n="exp_qa_2">Test cases / checklists / bug reports, DevTools, Postman (basic)</li>
+                  <li data-i18n="exp_qa_3">Напрямки: 3 Штурм, Хартія</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="note">
+            <div class="note__icon">🏗️</div>
+            <div class="note__text" data-i18n="extra_crane_note">
+              Додатково: машиніст усіх кранів, машиніст копра, давильних систем будівельних (багаторічний досвід).
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="note">
+            <div class="note__icon">🚗</div>
+            <div class="note__text" data-i18n="extra_drive_note">
+              Довго за кермом: дисципліна, уважність, тайм-менеджмент, робота в динаміці.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION & SERVICE -->
+      <section id="education" class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="edu_title">Освіта та служба</h3>
+          <span class="badge badge--soft" data-i18n="edu_badge">education & service</span>
+        </div>
+
+        <div class="card__body">
+          <div class="timeline">
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="edu_kpel_title">КПЕЛ — навчання</h4>
+                  <span class="tl__time">2007 — 2010</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="edu_kpel_1">Технічна освіта, дисципліна, робота з регламентами</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="edu_fire_title">В/ч А2190 — пожежна служба</h4>
+                  <span class="tl__time">2010 — 2011</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="edu_fire_1">Звання: сержант</li>
+                  <li data-i18n="edu_fire_2">Посада: старший пожежний</li>
+                  <li data-i18n="edu_fire_3">Командир першого взводу</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="edu_goit_title">GoIT — Frontend</h4>
+                  <span class="tl__time">2022</span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="edu_goit_1">HTML/CSS/JS, Git, практика на проєктах</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tl">
+              <div class="tl__dot"></div>
+              <div class="tl__content">
+                <div class="tl__top">
+                  <h4 data-i18n="edu_poplav_title">Університет (Поплавського) — Комп’ютерні науки</h4>
+                  <span class="tl__time">2023 — <span data-i18n="present">зараз</span></span>
+                </div>
+                <ul class="list">
+                  <li data-i18n="edu_poplav_1">2 курс, факультет комп’ютерних наук</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QA -->
+      <section id="qa" class="card">
+        <div class="card__head">
+          <h3 class="card__title">Manual QA</h3>
+          <span class="badge badge--glow">process</span>
+        </div>
+        <div class="card__body">
+          <div class="featureGrid">
+            <div class="feature">Auth</div>
+            <div class="feature">Forms</div>
+            <div class="feature">API</div>
+            <div class="feature">UI/UX</div>
+            <div class="feature">Regression</div>
+            <div class="feature">Reports</div>
+            <div class="feature">Mobile</div>
+            <div class="feature">DevTools</div>
+          </div>
+
+          <div class="divider"></div>
+
+          <button class="btn btn--primary" id="openCases2" type="button">
+            <span data-i18n="open_50_cases">Відкрити 50 QA кейсів</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section id="contacts" class="card">
+        <div class="card__head">
+          <h3 class="card__title" data-i18n="contacts_title">Контакти</h3>
+          <span class="badge badge--glow">let’s talk</span>
+        </div>
+        <div class="card__body">
+          <div class="contactGrid">
+            <a class="contact" href="tel:+380638122604">
+              <div class="contact__icon">
+                <img class="icon" src="call.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="contact__info">
+                <div class="contact__k" data-i18n="phone_k">Телефон</div>
+                <div class="contact__v">+380 63 812 26 04</div>
+              </div>
+              <div class="contact__go" aria-hidden="true">→</div>
+            </a>
+
+            <a class="contact" href="mailto:ilyasidorenko1992@gmail.com">
+              <div class="contact__icon">
+                <img class="icon" src="mail.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="contact__info">
+                <div class="contact__k" data-i18n="email_k">Пошта</div>
+                <div class="contact__v">ilyasidorenko1992@gmail.com</div>
+              </div>
+              <div class="contact__go" aria-hidden="true">→</div>
+            </a>
+
+            <a class="contact" target="_blank" rel="noreferrer" href="https://t.me/Ilya_sidorenk0">
+              <div class="contact__icon">
+                <img class="icon" src="telegram.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="contact__info">
+                <div class="contact__k">Telegram</div>
+                <div class="contact__v">@Ilya_sidorenk0</div>
+              </div>
+              <div class="contact__go" aria-hidden="true">→</div>
+            </a>
+
+            <a class="contact" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/ilya-sidorenko-a3860b246">
+              <div class="contact__icon">
+                <img class="icon" src="linkedin.png" alt="" aria-hidden="true" />
+              </div>
+              <div class="contact__info">
+                <div class="contact__k">LinkedIn</div>
+                <div class="contact__v" data-i18n="profile">Профіль</div>
+              </div>
+              <div class="contact__go" aria-hidden="true">→</div>
+            </a>
+          </div>
+
+          <div class="divider"></div>
+
+          <footer class="footer">
+            <div class="footer__left">
+              <span class="muted">© <span id="year"></span> Ilya Sidorenko</span>
+            </div>
+            <div class="footer__right">
+              <button class="btn btn--ghost" id="toTop" type="button">↑ Top</button>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- MODAL: Products (NDA) -->
+  <dialog class="modal" id="modalApps" aria-label="Продукти під NDA">
+    <div class="modal__card">
+      <div class="modal__head">
+        <div>
+          <h3 data-i18n="nda_title">Продані продукти (NDA)</h3>
+          <p class="muted" data-i18n="nda_sub">
+            Назви/бренди не розкриваю. Продано в різні країни. Деталі — на співбесіді.
+          </p>
+        </div>
+        <div class="modal__tools">
+          <button class="btn btn--ghost btn--icon" data-close="modalApps" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="ndaList">
+        <div class="ndaItem">
+          <div class="ndaItem__title">App #1 — Fleet CRM (Taxi / Partner-fleet)</div>
+          <div class="ndaItem__desc">
+            Ролі водіїв/адмінів, фінанси, статуси, заявки, звіти, інтеграції. Продано: Польща.
+          </div>
+        </div>
+        <div class="ndaItem">
+          <div class="ndaItem__title">App #2 — Fitness Membership & Booking</div>
+          <div class="ndaItem__desc">
+            Розклад, бронювання, абонементи, push-нагадування, аналітика. Продано: Німеччина.
+          </div>
+        </div>
+        <div class="ndaItem">
+          <div class="ndaItem__title">App #3 — E-commerce Mobile Store</div>
+          <div class="ndaItem__desc">
+            Каталог, фільтри, кошик, оплата, профіль, адмін-частина. Продано: Канада.
+          </div>
+        </div>
+        <div class="ndaItem">
+          <div class="ndaItem__title">App #4 — Logistics Tracking & Orders</div>
+          <div class="ndaItem__desc">
+            Трекінг доставки, статуси, заявки, сповіщення, інтеграції. Продано: ОАЕ.
+          </div>
+        </div>
+        <div class="ndaItem">
+          <div class="ndaItem__title">App #5 — Service Landing + Mini-CRM</div>
+          <div class="ndaItem__desc">
+            Лендінг + заявки, воронка, ролі, повідомлення, аналітика. Продано: Литва.
+          </div>
+        </div>
+      </div>
+
+      <div class="modal__foot">
+        <button class="btn btn--secondary" data-close="modalApps" type="button" data-i18n="close">Закрити</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: QA Cases (50) -->
+  <dialog class="modal" id="modalCases" aria-label="50 QA test cases">
+    <div class="modal__card modal__card--wide">
+      <div class="modal__head">
+        <div>
+          <h3 data-i18n="cases_title">50 QA test cases</h3>
+          <p class="muted" data-i18n="cases_hint">Натисни кейс → він розгорнеться (Preconditions / Steps / Expected)</p>
+        </div>
+        <div class="modal__tools">
+          <button class="btn btn--ghost" id="btnCopyCases" type="button">Copy</button>
+          <button class="btn btn--ghost btn--icon" data-close="modalCases" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="cases" id="cases">
+        <!-- ✅ 50 CASES (accordion) -->
+        <!-- Auth -->
+        <details class="case" open>
+          <summary class="case__id">TC-001 — Login: valid credentials</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">User exists and is active.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Login page</li><li>Enter valid email + password</li><li>Click “Sign in”</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">User is logged in, redirected to dashboard.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-002 — Login: invalid password</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">User exists.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Login</li><li>Enter valid email + invalid password</li><li>Sign in</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Error message shown, user not logged in.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-003 — Login: empty required fields</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">None.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Login</li><li>Click Sign in without input</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Validation errors for required fields.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-004 — Logout</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">User logged in.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open menu</li><li>Click Logout</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Session cleared, redirected to Login.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-005 — Password reset: request link</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">User email exists.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open “Forgot password”</li><li>Enter valid email</li><li>Submit</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Success message, reset email is sent.</div></div>
+          </div>
+        </details>
+
+        <!-- Profile -->
+        <details class="case">
+          <summary class="case__id">TC-006 — Profile: view personal data</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">Logged in.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Profile</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">User data displayed correctly.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-007 — Profile: update name</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">Logged in.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Profile</li><li>Edit name</li><li>Save</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Success toast, new name persists after refresh.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-008 — Profile: invalid email format</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">Logged in.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open Profile</li><li>Enter invalid email</li><li>Save</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Validation error, no save happens.</div></div>
+          </div>
+        </details>
+
+        <!-- Forms -->
+        <details class="case">
+          <summary class="case__id">TC-009 — Form: required fields validation</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">Open any create/edit form.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Clear required fields</li><li>Submit</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Errors shown, submit blocked.</div></div>
+          </div>
+        </details>
+
+        <details class="case">
+          <summary class="case__id">TC-010 — Form: max length restriction</summary>
+          <div class="case__meta">
+            <div><div class="case__k">Preconditions</div><div class="case__v">Form has text input with limit.</div></div>
+            <div><div class="case__k">Steps</div><div class="case__v"><ol><li>Paste very long string</li><li>Try submit</li></ol></div></div>
+            <div><div class="case__k">Expected</div><div class="case__v">Input limited or error message shown.</div></div>
+          </div>
+        </details>
+
+        <!-- CRUD list -->
+        <details class="case"><summary class="case__id">TC-011 — List: pagination next/prev</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">List has 2+ pages.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open list</li><li>Go to next page</li><li>Return prev</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Correct page data, controls work.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-012 — List: sort by column</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Sortable column exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click column header</li><li>Click again</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">ASC/DESC sorting toggles correctly.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-013 — List: search by keyword</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Search field exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Enter keyword</li><li>Apply search</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Only matching records are displayed.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-014 — Create item: success</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">User has create permission.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open create form</li><li>Fill valid data</li><li>Save</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Item created, appears in list.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-015 — Edit item: success</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Existing item.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open item</li><li>Edit field</li><li>Save</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Changes saved and shown in list.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-016 — Delete item: confirm dialog</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Existing item.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click Delete</li><li>Cancel</li><li>Delete again → Confirm</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Cancel keeps item, confirm deletes it.</div></div></div></details>
+
+        <!-- Permissions -->
+        <details class="case"><summary class="case__id">TC-017 — Permission: no access to admin page</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">User without admin role.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Try open /admin</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">403/redirect, access denied message.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-018 — Permission: hidden admin buttons</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">User without permission.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open list</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Create/Edit/Delete not visible.</div></div></div></details>
+
+        <!-- API / Errors -->
+        <details class="case"><summary class="case__id">TC-019 — API: handle 500 error gracefully</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Simulate API 500 (mock/offline).</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Trigger request</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">User sees friendly error + retry option.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-020 — API: loading state while fetching</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Slow network.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open list</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Skeleton/spinner shown until data loaded.</div></div></div></details>
+
+        <!-- UI/UX -->
+        <details class="case"><summary class="case__id">TC-021 — UI: hover states on buttons</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Desktop.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Hover primary/secondary/ghost buttons</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Smooth animation, no layout shift.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-022 — UI: responsive layout on mobile</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Mobile viewport.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open page</li><li>Scroll all sections</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Readable text, no horizontal scroll.</div></div></div></details>
+
+        <!-- Localization -->
+        <details class="case"><summary class="case__id">TC-023 — Language switch: UA → EN</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Page opened.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click EN</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Text changes to English, state saved.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-024 — Language persistence after reload</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">EN selected once.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Reload page</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">English remains active.</div></div></div></details>
+
+        <!-- Security -->
+        <details class="case"><summary class="case__id">TC-025 — Password field: masked input</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Login form.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Type password</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Characters are masked.</div></div></div></details>
+
+        <!-- Performance -->
+        <details class="case"><summary class="case__id">TC-026 — Performance: page loads under 2s on normal network</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Normal network profile.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Hard refresh</li><li>Check load</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">No heavy blocking, assets optimized.</div></div></div></details>
+
+        <!-- Compatibility -->
+        <details class="case"><summary class="case__id">TC-027 — Cross-browser: Chrome vs Safari</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Both browsers installed.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open in Chrome</li><li>Open in Safari</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Layout consistent, no broken styles.</div></div></div></details>
+
+        <!-- Accessibility -->
+        <details class="case"><summary class="case__id">TC-028 — Accessibility: keyboard navigation</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Desktop.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Use Tab to navigate</li><li>Activate buttons with Enter</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Focus visible, navigation works.</div></div></div></details>
+
+        <!-- Printing -->
+        <details class="case"><summary class="case__id">TC-029 — Print: desktop print layout</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Desktop print.css exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click Print</li><li>Preview</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Clean printable CV, no modals shown.</div></div></div></details>
+
+        <!-- Modals -->
+        <details class="case"><summary class="case__id">TC-030 — Modal: open & close by X</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Modal trigger exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open modal</li><li>Click X</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Modal closes, focus returns.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-031 — Modal: close by ESC</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Modal open.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Press ESC</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Modal closes.</div></div></div></details>
+
+        <!-- Inputs -->
+        <details class="case"><summary class="case__id">TC-032 — Input: trim spaces before submit</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Text input exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Enter value with leading/trailing spaces</li><li>Save</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Stored value trimmed or validated.</div></div></div></details>
+
+        <!-- Notifications -->
+        <details class="case"><summary class="case__id">TC-033 — Toast: shows after copy contacts</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Copy button exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click “Copy contacts”</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Toast “Copied ✅” appears.</div></div></div></details>
+
+        <!-- Links -->
+        <details class="case"><summary class="case__id">TC-034 — Social links open in new tab</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Social links present.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click each social icon</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Opens in new tab, correct URL.</div></div></div></details>
+
+        <!-- Visual -->
+        <details class="case"><summary class="case__id">TC-035 — No layout shift on hover animations</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Desktop.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Hover buttons, cards, tags</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Smooth transform only, no jumping.</div></div></div></details>
+
+        <!-- Scroll -->
+        <details class="case"><summary class="case__id">TC-036 — Anchor scroll to sections</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Nav links exist.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click nav links</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Scrolls to correct section.</div></div></div></details>
+
+        <!-- Mobile -->
+        <details class="case"><summary class="case__id">TC-037 — Mobile: burger opens and closes menu</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Mobile viewport.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Tap burger</li><li>Tap link</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Menu opens, then closes after click.</div></div></div></details>
+
+        <!-- Data -->
+        <details class="case"><summary class="case__id">TC-038 — Data: year in footer updates automatically</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Footer year element exists.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open page</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Current year is displayed.</div></div></div></details>
+
+        <!-- Copy -->
+        <details class="case"><summary class="case__id">TC-039 — Copy: cases content copied</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Copy button in modal.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open cases modal</li><li>Click Copy</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Cases text copied to clipboard.</div></div></div></details>
+
+        <!-- Negative UI -->
+        <details class="case"><summary class="case__id">TC-040 — Modal overflow: scroll inside modal only</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Cases modal has many items.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open modal</li><li>Scroll list</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Modal scrolls, background stays fixed.</div></div></div></details>
+
+        <!-- Extra 10 to reach 50 -->
+        <details class="case"><summary class="case__id">TC-041 — Button: disabled state (if any)</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Disabled button exists (e.g. during loading).</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Trigger loading state</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Button disabled, no double submit.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-042 — Network: offline mode shows friendly message</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Offline mode enabled.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open page or fetch section</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Offline hint shown, no crash.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-043 — Links: tel/mail open correct app</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Device supports tel/mail handlers.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click phone</li><li>Click email</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Dialer/mail client opens with correct value.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-044 — Scroll: “Top” button works</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Top button present.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Scroll down</li><li>Click Top</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Scroll to top smoothly.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-045 — Tag chips: hover animation on desktop</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Desktop.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Hover tags</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Hover effect smooth and consistent.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-046 — Modal: click outside closes (if enabled)</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Modal open.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Click backdrop</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Modal closes (or stays, per design).</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-047 — Language: numbers/dates remain readable</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">Switch language.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>UA → EN</li><li>Check dates</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Dates/IDs unchanged, text translated.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-048 — Printing: social icons not huge</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">print.css applied.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Print preview</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Icons scaled нормально, не “роздуває” сторінку.</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-049 — Content: no broken images</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">All png in root.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Open page</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">All icons/photo loaded (no 404).</div></div></div></details>
+        <details class="case"><summary class="case__id">TC-050 — Visual: long page background is continuous</summary><div class="case__meta"><div><div class="case__k">Preconditions</div><div class="case__v">bgContinuous + CSS updated.</div></div><div><div class="case__k">Steps</div><div class="case__v"><ol><li>Scroll to bottom</li></ol></div></div><div><div class="case__k">Expected</div><div class="case__v">Background not “cut”, looks continuous.</div></div></div></details>
+      </div>
+
+      <div class="modal__foot">
+        <button class="btn btn--secondary" data-close="modalCases" type="button" data-i18n="close">Закрити</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Minimal JS inside index (щоб все працювало одразу) -->
+  <script>
+    (function () {
+      "use strict";
+
+      const $ = (s, r=document) => r.querySelector(s);
+      const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+
+      // year
+      const y = $("#year");
+      if (y) y.textContent = new Date().getFullYear();
+
+      // top button
+      const toTop = $("#toTop");
+      if (toTop) toTop.addEventListener("click", () => window.scrollTo({top:0, behavior:"smooth"}));
+
+      // print
+      const btnPrint = $("#btnPrint");
+      if (btnPrint) btnPrint.addEventListener("click", () => window.print());
+
+      // toast
+      function toast(msg){
+        const t = $("#toast");
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add("is-show");
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => t.classList.remove("is-show"), 1400);
+      }
+
+      // copy contacts
+      const copyBtn = $("#btnCopyContacts");
+      if (copyBtn) copyBtn.addEventListener("click", async () => {
+        const val = copyBtn.getAttribute("data-copy") || "";
+        try {
+          await navigator.clipboard.writeText(val);
+          toast("Copied ✅");
+        } catch(e){
+          toast("Copy failed ❌");
+        }
+      });
+
+      // copy cases
+      const btnCopyCases = $("#btnCopyCases");
+      if (btnCopyCases) btnCopyCases.addEventListener("click", async () => {
+        const wrap = $("#cases");
+        const txt = wrap ? wrap.innerText.trim() : "";
+        try {
+          await navigator.clipboard.writeText(txt);
+          toast("Copied ✅");
+        } catch(e){
+          toast("Copy failed ❌");
+        }
+      });
+
+      // modals
+      function openModal(id){
+        const dlg = document.getElementById(id);
+        if (!dlg) return;
+        dlg.showModal ? dlg.showModal() : dlg.setAttribute("open","open");
+      }
+      function closeModal(id){
+        const dlg = document.getElementById(id);
+        if (!dlg) return;
+        dlg.close ? dlg.close() : dlg.removeAttribute("open");
+      }
+
+      const openApps = $("#openApps");
+      if (openApps) openApps.addEventListener("click", () => openModal("modalApps"));
+
+      const openCases = $("#openCases");
+      const openCases2 = $("#openCases2");
+      if (openCases) openCases.addEventListener("click", () => openModal("modalCases"));
+      if (openCases2) openCases2.addEventListener("click", () => openModal("modalCases"));
+
+      document.addEventListener("click", (e) => {
+        const el = e.target.closest("[data-close]");
+        if (!el) return;
+        closeModal(el.getAttribute("data-close"));
+      });
+
+      // mobile burger only
+      const burger = $("#burger");
+      const mobileNav = $("#mobileNav");
+      if (burger && mobileNav){
+        burger.addEventListener("click", () => {
+          const open = burger.classList.toggle("is-open");
+          burger.setAttribute("aria-expanded", String(open));
+          mobileNav.classList.toggle("is-open", open);
+          mobileNav.setAttribute("aria-hidden", String(!open));
+        });
+        $$(".mobileNav__link", mobileNav).forEach(a => a.addEventListener("click", () => {
+          burger.classList.remove("is-open");
+          burger.setAttribute("aria-expanded","false");
+          mobileNav.classList.remove("is-open");
+          mobileNav.setAttribute("aria-hidden","true");
+        }));
+      }
+
+      // Smooth anchors
+      $$('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const href = a.getAttribute("href");
+          if (!href || href === "#") return;
+          const el = document.querySelector(href);
+          if (!el) return;
+          e.preventDefault();
+          el.scrollIntoView({behavior:"smooth", block:"start"});
+          history.replaceState(null, "", href);
+        });
+      });
+
+      // Language switch (simple, can extend later)
+      const dict = {
+        uk: {}, // базова мова — тексти в HTML вже UA
+        en: {
+          nav_about:"About", nav_skills:"Skills", nav_exp:"Experience", nav_edu:"Education", nav_qa:"QA", nav_contacts:"Contacts",
+          print_btn:"Print",
+          headline_role:"Frontend • Full-Stack • Manual QA (Strong Junior)",
+          call:"Call", email:"Email", copy_contacts:"Copy",
+          actions_title:"Quick buttons",
+          nda_btn:"Products (NDA)", nda_desc:"5 apps • sold to different countries",
+          qa_cases_btn:"QA test cases", qa_cases_desc:"50 cases with expand",
+          skills_jump:"Skills", skills_jump_desc:"buttons / tags / levels",
+          exp_jump:"Experience", exp_jump_desc:"where / when / what I did",
+          open_to_work:"Open to remote work / projects",
+          hero_title:"Frontend • Full-Stack • Manual QA — UI, integrations and bug hunting.",
+          hero_lead:"Strong Junior. Fast learner. Clean structure. Result-oriented.",
+          tab_frontend:"Frontend", tab_fullstack:"Full-Stack", tab_qa:"Manual QA",
+          stat1:"responsive • animations • components",
+          stat2:"API • integrations • deploy",
+          stat3:"cases • checklists • bug reports",
+          about_title:"About",
+          about_p1:"Strong Junior Frontend / Full-Stack and Manual QA. Before IT: heavy production & service experience (cranes, hospitality management, bakery director, real estate, driving). In 2022 studied at GoIT, built projects for myself and clients. Started QA actively in 2025 (practice/volunteering to gain experience).",
+          about_focus_k:"Focus", about_focus_v:"UX • performance • structure • responsibility",
+          about_strength_k:"Strengths", about_strength_v:"discipline • system thinking • fast learning",
+          about_ready_k:"Ready", about_ready_v:"remote • ready for entry level with onboarding",
+          skills_title:"Skills (Tech)", skills_badge:"max as buttons",
+          lvl_strong:"strong", lvl_good:"good", lvl_growing:"growing",
+          skills_tools_title:"Tools",
+          exp_title:"Experience", exp_badge:"career timeline",
+          exp_dbk_title:"DBK-4 — Overhead crane operator", exp_dbk_1:"Overhead crane operations, production tasks, strict procedures", exp_dbk_2:"Safety, precision, responsibility",
+          exp_tar_title:"Tarantino Family — Bartender → Administrator", exp_tar_1:"Grew from bartender to administrator: shifts, standards, service control", exp_tar_2:"Places: Murakami, Rucola, Khachapuri & Vino, Lucky Luciano, Il Molino",
+          exp_metro_title:"Kyivmetrobud — Crane operator", exp_metro_1:"Heavy equipment operations on sites (responsible lifts/relocation)", exp_metro_2:"Discipline, team coordination, safety",
+          exp_mix_title:"Realtor + Director (bakery/pastry)", exp_mix_1:"Realtor: showings, clients, deal support", exp_mix_2:"Director: team, закупки, quality, processes, reporting",
+          exp_goit_title:"GoIT → IT projects (Frontend)", exp_goit_1:"GoIT training + own projects and freelance", exp_goit_2:"Websites/landing pages, integrations, UI, animations, deploy",
+          exp_qa_title:"Manual QA (practice/experience)", exp_qa_1:"Learned QA in 2025, did free work to gain real experience", exp_qa_2:"Test cases/checklists/bug reports, DevTools, Postman (basic)", exp_qa_3:"Domains: 3 Shturm, Khartiia",
+          extra_crane_note:"Also: operator of multiple crane types, pile driver, construction pressing systems (many years).",
+          extra_drive_note:"Long driving experience: discipline, attention, time management, dynamic work.",
+          edu_title:"Education & Service", edu_badge:"education & service",
+          edu_kpel_title:"KPEL — studies", edu_kpel_1:"Technical education, discipline, procedures",
+          edu_fire_title:"Military unit A2190 — Fire service", edu_fire_1:"Rank: Sergeant", edu_fire_2:"Position: Senior firefighter", edu_fire_3:"Commander of the 1st squad",
+          edu_goit_title:"GoIT — Frontend", edu_goit_1:"HTML/CSS/JS, Git, real practice",
+          edu_poplav_title:"University (Poplavskyi) — Computer Science", edu_poplav_1:"2nd year, Computer Science faculty",
+          open_50_cases:"Open 50 QA cases",
+          contacts_title:"Contacts",
+          phone_k:"Phone", email_k:"Email", profile:"Profile",
+          present:"now",
+          nda_title:"Sold products (NDA)", nda_sub:"No brands/clients disclosed. Sold to different countries. Details in interview.",
+          cases_title:"50 QA test cases", cases_hint:"Click a case → it expands (Preconditions / Steps / Expected)",
+          close:"Close"
+        }
+      };
+
+      function setLang(code){
+        document.documentElement.lang = code === "en" ? "en" : "uk";
+        $("#langUA")?.classList.toggle("is-active", code !== "en");
+        $("#langEN")?.classList.toggle("is-active", code === "en");
+        localStorage.setItem("cv_lang", code);
+
+        $$("[data-i18n]").forEach(el => {
+          const key = el.getAttribute("data-i18n");
+          const val = (dict[code] && dict[code][key]) || null;
+          if (val) el.textContent = val;
+        });
+      }
+
+      const saved = localStorage.getItem("cv_lang");
+      setLang(saved === "en" ? "en" : "uk");
+
+      $("#langUA")?.addEventListener("click", () => setLang("uk"));
+      $("#langEN")?.addEventListener("click", () => setLang("en"));
+    })();
+  </script>
+</body>
+</html>
